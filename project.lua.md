@@ -1,20 +1,30 @@
-"project.lua" is the project file for the game that contains information for the game and GUI adjustments. A reference copy is provided with the engine via the "A room." project.
+### "project.lua" is the project file for the game that contains information for the game and GUI adjustments. 
+**A reference copy is provided with the engine via the "A room." project.**
 
-NAME - The game's full proper name.
-AUTHOR - The game's author.
-`VERSION` - The game's version.
-`DESCRIPTION` - The game's description (only visible in the Main Menu).
+## Overview
 
-`FOLDER_NAME`
-`LANG`
+`NAME` - The game's full proper name.  
 
-`STARTING_FRAME`
+`AUTHOR` - The game's author.  
 
-`SECTIONS`
-`STARTING_SECTION`
-`STARTING_ROOM_ID`
+`VERSION` - The game's version.  
 
-`GUI_FONT`
+`DESCRIPTION` - The game's description (only visible in the Main Menu).  
+
+`FOLDER_NAME` - The game's folder name in **_lowercase_** (for `"A room"` it's `"demo"`).  
+
+`LANG` - A table that contains language file paths for each language.  
+**The formatting is:** `en = "en.lua"`  
+
+`STARTING_FRAME` - The _frame_ that the engine executes first when the game is launched.
+
+`SECTIONS` - A list of sections in the game.   
+**The formatting is:** `{"test", ...}`, where `"test"` is `mods/game/sections/test.lua`.  
+
+`STARTING_SECTION` - The ID of the starting **_section_**.  
+`STARTING_ROOM_ID` - The ID of the starting **_room_**.  
+
+`GUI_FONT` - The game's primary font in **.pgf**  
 
 `GUI_CURSOR`
 * `IMG`
