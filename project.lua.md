@@ -11,7 +11,7 @@
 
 `DESCRIPTION` - The game's description (only visible in the Main Menu).  
 
-`FOLDER_NAME` - The game's folder name in **_lowercase_** (for `"A room"` it's `"demo"`).  
+`FOLDER_NAME` - The game's folder name in **_lowercase_** (for `"A room."` it's `"demo"`).  
 
 `LANG` - A table that contains language file paths for each language.  
 **The formatting is:** `en = "en.lua"`  
