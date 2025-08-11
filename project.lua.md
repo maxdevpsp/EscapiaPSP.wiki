@@ -1,4 +1,4 @@
-### "project.lua" is the project file for the game that contains information for the game and GUI adjustments. 
+**"project.lua" is the project file for the game that contains information for the game and GUI adjustments. **
 **A reference copy is provided with the engine via the "A room." project.**
 
 ## Overview
